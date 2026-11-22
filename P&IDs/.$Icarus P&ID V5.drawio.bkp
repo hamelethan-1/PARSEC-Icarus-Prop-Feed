@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="t9c7cJgZ9y9Mx8l7IccP">
-    <mxGraphModel dx="3213" dy="1754" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2012" dy="876" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -443,7 +443,7 @@
           <mxGeometry height="30" width="60" x="406.84" y="499" as="geometry" />
         </mxCell>
         <mxCell id="OFBATWCXYqZekGVgKMmR-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;rotation=0;fontSize=10;" value="4500 PSI" vertex="1">
-          <mxGeometry height="30" width="60" x="243.9" y="435" as="geometry" />
+          <mxGeometry height="30" width="60" x="245.64000000000001" y="435" as="geometry" />
         </mxCell>
         <mxCell id="OFBATWCXYqZekGVgKMmR-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;rotation=90;fontSize=10;" value="700&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;PSI&lt;/span&gt;" vertex="1">
           <mxGeometry height="30" width="60" x="405.83" y="604.17" as="geometry" />
