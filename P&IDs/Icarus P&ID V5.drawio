@@ -1,9 +1,18 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="t9c7cJgZ9y9Mx8l7IccP">
-    <mxGraphModel dx="2575" dy="1805" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1285" dy="702" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="ZoaYru8d3ro8IXKzF7Sb-2" edge="1" parent="1" source="ZoaYru8d3ro8IXKzF7Sb-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;entryX=0.017;entryY=0.742;entryDx=0;entryDy=0;entryPerimeter=0;fillColor=#fad7ac;strokeColor=#b46504;" target="OFBATWCXYqZekGVgKMmR-16">
+          <mxGeometry relative="1" x="-0.5596" as="geometry">
+            <Array as="points">
+              <mxPoint x="342.5" y="850" />
+              <mxPoint x="342.4" y="857.4" />
+            </Array>
+            <mxPoint x="342.39" y="860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="IyBdnV2JNPooFhTq2n9a-8" edge="1" parent="1" source="n3-NMIeOgN07ceJVYN8R-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;strokeColor=#b46504;fillColor=#fad7ac;" target="IyBdnV2JNPooFhTq2n9a-2">
           <mxGeometry relative="1" x="0.2448" as="geometry">
             <Array as="points">
@@ -15,9 +24,9 @@
         <mxCell id="n3-NMIeOgN07ceJVYN8R-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;fillColor=#fad7ac;strokeColor=#b46504;" value="He (4500 PSI)&lt;div&gt;13L&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="80" x="303.9" y="210.00000000000003" as="geometry" />
         </mxCell>
-        <mxCell id="n3-NMIeOgN07ceJVYN8R-7" edge="1" parent="1" source="o5DUjrVBFMdm4hQy-CM6-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;endArrow=none;endFill=0;strokeColor=#b46504;fillColor=#fad7ac;exitX=0;exitY=0.67;exitDx=0;exitDy=0;exitPerimeter=0;">
-          <mxGeometry relative="1" x="-0.0917" as="geometry">
-            <mxPoint x="340" y="857.18" as="targetPoint" />
+        <mxCell id="n3-NMIeOgN07ceJVYN8R-7" edge="1" parent="1" source="o5DUjrVBFMdm4hQy-CM6-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;endArrow=none;endFill=0;strokeColor=#b46504;fillColor=#fad7ac;exitX=0;exitY=0.67;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.016;entryY=0.503;entryDx=0;entryDy=0;entryPerimeter=0;" target="ZoaYru8d3ro8IXKzF7Sb-1">
+          <mxGeometry relative="1" x="0.2654" as="geometry">
+            <mxPoint x="340" y="800" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="n3-NMIeOgN07ceJVYN8R-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#b46504;fontSize=10;fillColor=#fad7ac;" value="&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;MAIN&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;MANIFOLD&lt;/font&gt;" vertex="1">
@@ -485,6 +494,9 @@
         </mxCell>
         <mxCell id="Ypy7U_wa-V7r1AJhUJUp-1" parent="1" style="triangle;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fad7ac;strokeColor=#b46504;align=center;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); text-decoration-line: inherit;&quot;&gt;Helium Fill&lt;/span&gt;" vertex="1">
           <mxGeometry height="80" width="70" x="166.27" y="417.48" as="geometry" />
+        </mxCell>
+        <mxCell id="ZoaYru8d3ro8IXKzF7Sb-1" parent="1" style="verticalLabelPosition=bottom;align=center;html=1;verticalAlign=top;pointerEvents=1;dashed=0;shape=mxgraph.pid2valves.valve;valveType=check;strokeColor=#b46504;fillColor=#fad7ac;rotation=90;" value="" vertex="1">
+          <mxGeometry height="20.79" width="31.28" x="326.75" y="816.25" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
