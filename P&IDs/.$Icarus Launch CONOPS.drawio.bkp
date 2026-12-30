@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="60_9OebpyUfwJbXA6s14">
-    <mxGraphModel dx="2188" dy="1245" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1269" dy="722" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -33,9 +33,6 @@
         </mxCell>
         <mxCell id="3dqbF2aOkR1AiGTbSMQg-10" parent="1" style="verticalLabelPosition=middle;verticalAlign=middle;html=1;shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;size=0.23;arcSize=10;flipV=1;labelPosition=center;align=center;legacyAnchorPoints=0;fillColor=#fad7ac;strokeColor=#b46504;" value="Helium Fill" vertex="1">
           <mxGeometry height="60" width="100" x="27.5" y="150" as="geometry" />
-        </mxCell>
-        <mxCell id="3dqbF2aOkR1AiGTbSMQg-13" parent="1" style="verticalLabelPosition=middle;verticalAlign=middle;html=1;shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;size=0.23;arcSize=10;flipV=1;labelPosition=center;align=center;legacyAnchorPoints=0;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="Exit Launch&amp;nbsp;&lt;div&gt;Area&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="100" x="27.5" y="400" as="geometry" />
         </mxCell>
         <mxCell id="3dqbF2aOkR1AiGTbSMQg-43" edge="1" parent="1" source="3dqbF2aOkR1AiGTbSMQg-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="9E3bxOBQYTCMH-A22-AF-1">
           <mxGeometry relative="1" as="geometry" />
@@ -70,9 +67,13 @@
             <mxPoint x="400" y="350" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-13" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="pHLIFF9Eq2ukrHX2lKvp-6">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-13" edge="1" parent="1" source="PJC2DPtKyEF5IS59H7-_-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dOM42YRLvRtrLCD-8Lng-2">
+          <mxGeometry relative="1" x="0.0877" as="geometry">
+            <Array as="points">
+              <mxPoint x="590" y="337.5" />
+            </Array>
             <mxPoint x="530" y="349.9999999999999" as="sourcePoint" />
+            <mxPoint x="590" y="337.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="pHLIFF9Eq2ukrHX2lKvp-14" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
@@ -99,32 +100,24 @@
             <mxPoint x="487.5" y="645" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3dqbF2aOkR1AiGTbSMQg-42" edge="1" parent="1" source="3dqbF2aOkR1AiGTbSMQg-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="3dqbF2aOkR1AiGTbSMQg-18">
-          <mxGeometry relative="1" x="0.4862" as="geometry">
-            <Array as="points">
-              <mxPoint x="80" y="460" />
-              <mxPoint x="80" y="480" />
-              <mxPoint x="160" y="480" />
-              <mxPoint x="160" y="60" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
         <mxCell id="3dqbF2aOkR1AiGTbSMQg-65" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="480" y="210" as="sourcePoint" />
             <mxPoint x="480" y="230" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="ZXpwDB4uRDx8TeZ0NBnJ-2" edge="1" parent="1" source="3dqbF2aOkR1AiGTbSMQg-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZXpwDB4uRDx8TeZ0NBnJ-1">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="ZXpwDB4uRDx8TeZ0NBnJ-2" edge="1" parent="1" source="3dqbF2aOkR1AiGTbSMQg-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryPerimeter=0;" target="3dqbF2aOkR1AiGTbSMQg-18">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="77.5" y="319.9999999999999" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="3dqbF2aOkR1AiGTbSMQg-66" parent="1" style="verticalLabelPosition=middle;verticalAlign=middle;html=1;shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;size=0.23;arcSize=10;flipV=1;labelPosition=center;align=center;legacyAnchorPoints=0;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="Call Bunker" vertex="1">
-          <mxGeometry height="50" width="100" x="27.5" y="250" as="geometry" />
+          <mxGeometry height="50" width="100" x="27.5" y="240" as="geometry" />
         </mxCell>
         <mxCell id="APE0lwShgRbWUphXStld-4" edge="1" parent="1" source="APE0lwShgRbWUphXStld-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="APE0lwShgRbWUphXStld-3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="APE0lwShgRbWUphXStld-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.loop_limit;whiteSpace=wrap;fillColor=#d0cee2;strokeColor=#56517e;" value="LOX Tank Pressure &amp;gt; 900 psi" vertex="1">
+        <mxCell id="APE0lwShgRbWUphXStld-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.loop_limit;whiteSpace=wrap;fillColor=#d0cee2;strokeColor=#56517e;" value="LOX Tank Pressure &amp;gt; 800 psi" vertex="1">
           <mxGeometry height="60" width="100" x="1150" y="140" as="geometry" />
         </mxCell>
         <mxCell id="APE0lwShgRbWUphXStld-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#b1ddf0;strokeColor=#10739e;" value="Open LOX Vent until 700 psi" vertex="1">
@@ -133,7 +126,7 @@
         <mxCell id="APE0lwShgRbWUphXStld-5" edge="1" parent="1" source="APE0lwShgRbWUphXStld-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="APE0lwShgRbWUphXStld-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="APE0lwShgRbWUphXStld-6" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.loop_limit;whiteSpace=wrap;fillColor=#d0cee2;strokeColor=#56517e;" value="Fuel Tank Pressure &amp;gt; 900 psi" vertex="1">
+        <mxCell id="APE0lwShgRbWUphXStld-6" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.loop_limit;whiteSpace=wrap;fillColor=#d0cee2;strokeColor=#56517e;" value="Fuel Tank Pressure &amp;gt; 800 psi" vertex="1">
           <mxGeometry height="60" width="100" x="1270" y="140" as="geometry" />
         </mxCell>
         <mxCell id="APE0lwShgRbWUphXStld-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad9d5;strokeColor=#ae4132;" value="Open Fuel Vent until 700 psi&amp;nbsp;" vertex="1">
@@ -147,7 +140,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="APE0lwShgRbWUphXStld-9" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.loop_limit;whiteSpace=wrap;fillColor=#d0cee2;strokeColor=#56517e;" value="LOX&amp;nbsp; Tank Pressure &amp;gt; 1200 psi" vertex="1">
+        <mxCell id="APE0lwShgRbWUphXStld-9" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.loop_limit;whiteSpace=wrap;fillColor=#d0cee2;strokeColor=#56517e;" value="LOX&amp;nbsp; Tank Pressure &amp;gt; 900 psi" vertex="1">
           <mxGeometry height="60" width="100" x="260" y="552" as="geometry" />
         </mxCell>
         <mxCell id="9E3bxOBQYTCMH-A22-AF-3" edge="1" parent="1" source="9E3bxOBQYTCMH-A22-AF-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="3dqbF2aOkR1AiGTbSMQg-9">
@@ -171,9 +164,6 @@
         <mxCell id="pHLIFF9Eq2ukrHX2lKvp-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad7ac;strokeColor=#b46504;" value="He QD" vertex="1">
           <mxGeometry height="50" width="100" x="320" y="420" as="geometry" />
         </mxCell>
-        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#b1ddf0;strokeColor=#10739e;" value="LOX QD" vertex="1">
-          <mxGeometry height="50" width="100" x="540" y="420" as="geometry" />
-        </mxCell>
         <mxCell id="pHLIFF9Eq2ukrHX2lKvp-15" edge="1" parent="1" source="pHLIFF9Eq2ukrHX2lKvp-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="3dqbF2aOkR1AiGTbSMQg-26">
           <mxGeometry relative="1" x="0.3675" as="geometry">
             <Array as="points">
@@ -193,13 +183,14 @@
             <mxPoint x="480" y="470" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-17" edge="1" parent="1" source="pHLIFF9Eq2ukrHX2lKvp-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="3dqbF2aOkR1AiGTbSMQg-26">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-17" edge="1" parent="1" source="dOM42YRLvRtrLCD-8Lng-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="3dqbF2aOkR1AiGTbSMQg-26">
+          <mxGeometry relative="1" x="-0.0092" as="geometry">
             <Array as="points">
               <mxPoint x="590" y="490" />
               <mxPoint x="660" y="490" />
               <mxPoint x="660" y="60" />
             </Array>
+            <mxPoint x="590" y="470" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="pHLIFF9Eq2ukrHX2lKvp-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad7ac;strokeColor=#b46504;" value="He Vent" vertex="1">
@@ -289,19 +280,16 @@
         <mxCell id="pHLIFF9Eq2ukrHX2lKvp-75" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad7ac;strokeColor=#b46504;" value="Close Helium Fill Valve" vertex="1">
           <mxGeometry height="60" width="100" x="45" y="880" as="geometry" />
         </mxCell>
-        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-79" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#b1ddf0;strokeColor=#10739e;" value="Open LOX Fill Until 15 psi" vertex="1">
+        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-79" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#b1ddf0;strokeColor=#10739e;" value="Open LOX Fill Valve" vertex="1">
           <mxGeometry height="60" width="100" x="570" y="980" as="geometry" />
         </mxCell>
-        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-80" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad9d5;strokeColor=#ae4132;" value="Open Fuel Throttle Until 15 psi inlet&amp;nbsp;" vertex="1">
+        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-80" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad9d5;strokeColor=#ae4132;" value="Open Fuel Throttle Vavle" vertex="1">
           <mxGeometry height="60" width="100" x="455" y="980" as="geometry" />
         </mxCell>
-        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-127" edge="1" parent="1" source="pHLIFF9Eq2ukrHX2lKvp-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="pHLIFF9Eq2ukrHX2lKvp-126">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-86" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad7ac;strokeColor=#b46504;" value="Open LOX &amp;amp; Fuel Press until 15 psi" vertex="1">
+        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-86" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad7ac;strokeColor=#b46504;" value="Open LOX &amp;amp; Fuel Press&amp;nbsp;" vertex="1">
           <mxGeometry height="60" width="100" x="160" y="970" as="geometry" />
         </mxCell>
-        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-88" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad7ac;strokeColor=#b46504;" value="Open Helium Vent Valve Until 15 psi" vertex="1">
+        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-88" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad7ac;strokeColor=#b46504;" value="Open Helium Vent Valve&amp;nbsp;" vertex="1">
           <mxGeometry height="60" width="100" x="45" y="970" as="geometry" />
         </mxCell>
         <mxCell id="pHLIFF9Eq2ukrHX2lKvp-98" edge="1" parent="1" source="pHLIFF9Eq2ukrHX2lKvp-92" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="pHLIFF9Eq2ukrHX2lKvp-45">
@@ -366,14 +354,8 @@
         <mxCell id="pHLIFF9Eq2ukrHX2lKvp-105" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;fillColor=#ffcccc;strokeColor=#36393d;" value="NO" vertex="1">
           <mxGeometry height="60" width="100" x="570" y="880" as="geometry" />
         </mxCell>
-        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-112" edge="1" parent="1" source="pHLIFF9Eq2ukrHX2lKvp-106" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="pHLIFF9Eq2ukrHX2lKvp-107">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-106" parent="1" style="verticalLabelPosition=middle;verticalAlign=middle;html=1;shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;size=0.23;arcSize=10;flipV=1;labelPosition=center;align=center;legacyAnchorPoints=0;fillColor=#e6d0de;strokeColor=#996185;gradientColor=#d5739d;" value="Callout Early Return &amp;amp;&amp;nbsp;&lt;div&gt;Divert&lt;/div&gt;" vertex="1">
+        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-106" parent="1" style="verticalLabelPosition=middle;verticalAlign=middle;html=1;shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;size=0.23;arcSize=10;flipV=1;labelPosition=center;align=center;legacyAnchorPoints=0;fillColor=#e6d0de;strokeColor=#996185;gradientColor=#d5739d;" value="Land Immediately" vertex="1">
           <mxGeometry height="60" width="100" x="830" y="980" as="geometry" />
-        </mxCell>
-        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-107" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#6a00ff;strokeColor=#3700CC;fontColor=#ffffff;" value="Land at Abort Site Immediately" vertex="1">
-          <mxGeometry height="60" width="100" x="830" y="1070" as="geometry" />
         </mxCell>
         <mxCell id="pHLIFF9Eq2ukrHX2lKvp-120" edge="1" parent="1" source="pHLIFF9Eq2ukrHX2lKvp-116" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="pHLIFF9Eq2ukrHX2lKvp-119" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -394,23 +376,14 @@
         <mxCell id="pHLIFF9Eq2ukrHX2lKvp-119" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.loop_limit;whiteSpace=wrap;fillColor=#d0cee2;strokeColor=#56517e;" value="Helium Tank Pressure &amp;lt; 4400 psi&amp;nbsp;" vertex="1">
           <mxGeometry height="60" width="100" x="720" y="630" as="geometry" />
         </mxCell>
-        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-126" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad7ac;strokeColor=#b46504;" value="Open LOX &amp;amp; Fuel Vent&amp;nbsp;" vertex="1">
-          <mxGeometry height="60" width="100" x="160" y="1060" as="geometry" />
-        </mxCell>
         <mxCell id="pHLIFF9Eq2ukrHX2lKvp-128" edge="1" parent="1" source="pHLIFF9Eq2ukrHX2lKvp-129" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="pHLIFF9Eq2ukrHX2lKvp-131" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="pHLIFF9Eq2ukrHX2lKvp-129" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad7ac;strokeColor=#b46504;" value="Open LOX &amp;amp; Fuel Vent&amp;nbsp;" vertex="1">
           <mxGeometry height="60" width="100" x="685" y="980" as="geometry" />
         </mxCell>
-        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-130" edge="1" parent="1" source="pHLIFF9Eq2ukrHX2lKvp-131" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="pHLIFF9Eq2ukrHX2lKvp-132">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-131" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad7ac;strokeColor=#b46504;" value="Open LOX &amp;amp; Fuel Press until 15 psi" vertex="1">
+        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-131" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad7ac;strokeColor=#b46504;" value="Open LOX &amp;amp; Fuel Press&amp;nbsp;" vertex="1">
           <mxGeometry height="60" width="100" x="685" y="1070" as="geometry" />
-        </mxCell>
-        <mxCell id="pHLIFF9Eq2ukrHX2lKvp-132" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad7ac;strokeColor=#b46504;" value="Open LOX &amp;amp; Fuel Vent&amp;nbsp;" vertex="1">
-          <mxGeometry height="60" width="100" x="685" y="1160" as="geometry" />
         </mxCell>
         <mxCell id="omBxIWJygUT4UUf8hwTj-2" edge="1" parent="1" source="omBxIWJygUT4UUf8hwTj-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="pHLIFF9Eq2ukrHX2lKvp-94">
           <mxGeometry relative="1" as="geometry">
@@ -420,7 +393,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="omBxIWJygUT4UUf8hwTj-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.loop_limit;whiteSpace=wrap;fillColor=#d0cee2;strokeColor=#56517e;" value="LOX&amp;nbsp; Tank Pressure &amp;gt; 1200 psi" vertex="1">
+        <mxCell id="omBxIWJygUT4UUf8hwTj-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.loop_limit;whiteSpace=wrap;fillColor=#d0cee2;strokeColor=#56517e;" value="LOX&amp;nbsp; Tank Pressure &amp;gt; 900 psi" vertex="1">
           <mxGeometry height="60" width="100" x="145" y="552" as="geometry" />
         </mxCell>
         <mxCell id="PJC2DPtKyEF5IS59H7-_-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad9d5;strokeColor=#ae4132;" value="Fuel Press" vertex="1">
@@ -432,14 +405,38 @@
         <mxCell id="PJC2DPtKyEF5IS59H7-_-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fad7ac;strokeColor=#b46504;" value="He Purge" vertex="1">
           <mxGeometry height="60" width="100" x="430" y="230" as="geometry" />
         </mxCell>
-        <mxCell id="PJC2DPtKyEF5IS59H7-_-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#b1ddf0;strokeColor=#10739e;" value="LOX Press" vertex="1">
-          <mxGeometry height="60" width="100" x="430" y="150" as="geometry" />
+        <mxCell id="r346XXjYjqIwSx6U7Y70-2" edge="1" parent="1" source="r346XXjYjqIwSx6U7Y70-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="pHLIFF9Eq2ukrHX2lKvp-94">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="80" y="640" />
+              <mxPoint x="540" y="640" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="ZXpwDB4uRDx8TeZ0NBnJ-3" edge="1" parent="1" source="ZXpwDB4uRDx8TeZ0NBnJ-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3dqbF2aOkR1AiGTbSMQg-13">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="r346XXjYjqIwSx6U7Y70-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.loop_limit;whiteSpace=wrap;fillColor=#d0cee2;strokeColor=#56517e;" value="No Communication with Control Bunker" vertex="1">
+          <mxGeometry height="60" width="100" x="30" y="550" as="geometry" />
         </mxCell>
-        <mxCell id="ZXpwDB4uRDx8TeZ0NBnJ-1" parent="1" style="verticalLabelPosition=middle;verticalAlign=middle;html=1;shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;size=0.23;arcSize=10;flipV=1;labelPosition=center;align=center;legacyAnchorPoints=0;fillColor=#fad7ac;strokeColor=#b46504;" value="Helium Fill" vertex="1">
-          <mxGeometry height="60" width="100" x="27.5" y="320" as="geometry" />
+        <mxCell id="r346XXjYjqIwSx6U7Y70-4" edge="1" parent="1" source="r346XXjYjqIwSx6U7Y70-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="pHLIFF9Eq2ukrHX2lKvp-94">
+          <mxGeometry relative="1" x="0.0769" as="geometry">
+            <Array as="points">
+              <mxPoint x="80" y="640" />
+              <mxPoint x="540" y="640" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r346XXjYjqIwSx6U7Y70-3" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.loop_limit;whiteSpace=wrap;fillColor=#d0cee2;strokeColor=#56517e;" value="Rocket Landed" vertex="1">
+          <mxGeometry height="60" width="100" x="30" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="dOM42YRLvRtrLCD-8Lng-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#b1ddf0;strokeColor=#10739e;" value="LOX Press" vertex="1">
+          <mxGeometry height="50" width="100" x="540" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="dOM42YRLvRtrLCD-8Lng-3" edge="1" parent="1" source="dOM42YRLvRtrLCD-8Lng-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dOM42YRLvRtrLCD-8Lng-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOM42YRLvRtrLCD-8Lng-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#b1ddf0;strokeColor=#10739e;" value="LOX QD" vertex="1">
+          <mxGeometry height="50" width="100" x="540" y="350" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
